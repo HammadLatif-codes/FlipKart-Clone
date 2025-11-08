@@ -1,0 +1,51 @@
+                                                 E-Commerce FlipKart 
+        DOTENV PACKAGE                              
+We installed dotenv package -> we are using port numbers of our own   ( in .env file)
+
+We changed script in package.json so that we can fetch port number from .env fiel
+FROM
+
+  "scripts": {
+     "start":  "nodemon -w . -w .env ./src/index.server.js"
+   }
+
+TO
+
+  "scripts": {
+    "start": "node -r dotenv/config src/index.server.js dotenv_config_path=src/.env dotenv_config_debug=true",
+    "start:dev": "nodemon --exec \"npm start\""
+  }
+
+
+-> Admin Sign up
+   admin already exists or not validation 
+   input field values validation   through express-validator
+
+-> Admin Sign in
+   input field values validation   through express-validator
+
+
+-> User Sign up
+   input field values validation   through express-validator
+
+-> User Sign in
+   input field values validation   through express-validator
+
+
+{"email" : "hammadlatif408@gmail.com",
+"password" : "hammad1122"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+user Token
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2M2JiNmFmZTY0NzdlOTM0NzAxMDcyOGYiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE2NzMyNjczMDIsImV4cCI6MTY3MzMzOTMwMn0.7kdGGx-1L6GAZzaXuNIYVcHHzZEUlOyRO_0-SEZqOGw
